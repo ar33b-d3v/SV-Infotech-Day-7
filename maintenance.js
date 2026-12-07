@@ -43,7 +43,7 @@ function displayMaintenance(){
             <label>Update Status</label>
             <select onchange="updateMaintenanceStatus(${record.id}, this.value)">
                 <option value="Scheduled" ${record.status==="Scheduled" ? "selected" : ""}>Scheduled</option>
-                <option value="In progress" ${record.status==="In progress" ? "selected" : ""}>In progress</option>
+                <option value="In progress" ${record.status==="In Progress" ? "selected" : ""}>In progress</option>
                 <option value="Completed" ${record.status==="Completed" ? "selected" : ""}>Completed</option>
                 <option value="Cancelled" ${record.status==="Cancelled" ? "selected" : ""}>Cancelled</option>
             </select>
