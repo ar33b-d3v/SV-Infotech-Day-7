@@ -9,7 +9,7 @@ maintenanceForm.addEventListener("submit", function(e){
         id: Date.now(),
         assetId: document.getElementById("assetId").value.trim(),
         type: document.getElementById("maintenanceType").value,
-        date: document.getElementById("scheduleDate").value,
+        date: document.getElementById("scheduledDate").value,
         technician: document.getElementById("technician").value.trim(),
         description: document.getElementById("description").value.trim(),
         status: "Scheduled" 
