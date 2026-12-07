@@ -15,7 +15,7 @@ maintenanceForm.addEventListener("submit", function(e){
         status: "Scheduled" 
     };
 
-    if (!record.assetId || !record.type || !record.date || record.technician || record.description){
+    if (!record.assetId || !record.type || !record.date || !record.technician || !record.description){
         alert("Please fill all the mandatory fields");
         return;
     }
