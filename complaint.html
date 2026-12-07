@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Form</title>
+</head>
+<body>
+    <h2>Register a complaint</h2>
+    <form id="complaintForm">
+        <label>Asset ID</label>
+        <input type="text" id="complaintAsset" required>
+
+        <label>Complaint Title</label>
+        <input type="text" id="complainTitle" maxlength="100" required>
+
+        <label>Description</label>
+        <textarea id="complaintDescription" maxlength="1000" required></textarea>
+
+        <label>Priority</label>
+        <select id="priority" required>
+            <option value="">Select Priority</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+            <option value="Critical">Critical</option>
+        </select>
+        
+        <label>Reported By</label>
+        <input type="text" id="reportedBy" required>
+
+        <button type="submit">Submit complaint</button>
+    </form>
+    <script src="complaint.js"></script>
+    
+</body>
+</html>
